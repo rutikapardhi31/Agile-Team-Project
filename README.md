@@ -18,6 +18,6 @@ Agile Board
 Markdown
 
 ## Branching Strategy
-Main:Stable Code
+main:stable code
 
-Feature branches:Individual Feature
+feature branches:individual feature
