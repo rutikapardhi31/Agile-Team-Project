@@ -20,4 +20,4 @@ Markdown
 ## Branching Strategy
 Main:Stable Code
 
-Feature branches:individual feature
+Feature branches:Individual Feature
